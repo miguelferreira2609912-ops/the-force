@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+
+  <title>THE FORCE — Competitive Community</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- MENU -->
+  <header class="topbar">
+
+    <a class="brand" href="#inicio" aria-label="THE FORCE início">
+      <span class="brand-mark">F</span>
+      <span>THE<span class="red">FORCE</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      ☰
+    </button>
+
+    <nav id="mainNav">
+      <a class="active" href="#inicio">Início</a>
+      <a href="#rankings">Rankings</a>
+      <a href="#divisoes">Divisões</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+
+    <a class="discord-button"
+       href="https://discord.gg/UupFRQhySK"
+       target="_blank"
+       rel="noopener noreferrer">
+      ENTRAR NO DISCORD <span>↗</span>
+    </a>
+
+  </header>
+
+  <main>
+
+    <!-- INÍCIO -->
+    <section class="hero" id="inicio">
+
+      <div class="hero-copy">
+
+        <div class="eyebrow">
+          <span class="pulse"></span>
+          COMUNIDADE COMPETITIVA
+        </div>
+
+        <h1>
+          DOMINE.<br>
+          <span class="outline">EVOLUA.</span><br>
+          <span class="red">VENÇA.</span>
+        </h1>
+
+        <p>
+          Não é só sobre jogar. É sobre provar do que você é capaz.
+          Encontre seu lugar, evolua com a equipe e faça parte da THE FORCE.
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="primary-button"
+             href="https://discord.gg/UupFRQhySK"
+             target="_blank"
+             rel="noopener noreferrer">
+            FAZER PARTE <span>↗</span>
+          </a>
+
+          <a class="text-button" href="#rankings">
+            VER RANKINGS <span>↓</span>
+          </a>
+
+        </div>
+
+        <div class="hero-note">
+          <span class="live-dot"></span>
+          RECRUTAMENTO E COMUNIDADE NO DISCORD
+        </div>
+
+      </div>
+
+      <div class="hero-art" aria-label="Arte abstrata vermelha da THE FORCE">
+
+        <div class="ring ring-a"></div>
+        <div class="ring ring-b"></div>
+
+        <div class="hero-emblem">F</div>
+
+        <div class="hero-vertical">
+          THE FORCE / EST. 2026
+        </div>
+
+        <div class="hero-stamp">
+          NO<br>LIMITS<span>✦</span>
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 / 04</span>
+        <span class="line"></span>
+        <span>THE FORCE COMMUNITY</span>
+      </div>
+
+    </section>
+
+    <!-- ESTATÍSTICAS -->
+    <section class="stats" id="sobre">
+
+      <div class="stat">
+        <strong>01</strong>
+        <span>UMA SÓ<br>IDENTIDADE</span>
+      </div>
+
+      <div class="stat">
+        <strong>100%</strong>
+        <span>FOCO EM<br>EVOLUÇÃO</span>
+      </div>
+
+      <div class="stat">
+        <strong>∞</strong>
+        <span>ESPAÇO PARA<br>CRESCER</span>
+      </div>
+
+      <div class="stats-cta">
+        <span>PRONTO PARA O PRÓXIMO NÍVEL?</span>
+
+        <a href="https://discord.gg/UupFRQhySK"
+           target="_blank"
+           rel="noopener noreferrer">
+          CONECTE-SE COM A GENTE ↗
+        </a>
+      </div>
+
+    </section>
+
+    <!-- RANKING -->
+    <section class="section rankings-section" id="rankings">
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">DESTAQUES DA COMUNIDADE</div>
+          <h2>RANKING <span class="red">GERAL</span></h2>
+        </div>
+
+        <div class="section-caption">
+          OS NOMES EM DESTAQUE<br>
+          <span>CLASSIFICAÇÃO POR BOUNTY</span>
+        </div>
+
+      </div>
+
+      <!-- FILTROS E PESQUISA -->
+      <div class="ranking-toolbar">
+
+        <div class="tabs">
+
+          <button class="tab active" data-filter="all">
+            GERAL
+          </button>
+
+          <button class="tab"
+            data-filter="🐦‍🔥┆ᗞIᐯ 𝑻𝒉𝒆 𝑭𝒐𝒓𝒄𝒆 1">
+            THE FORCE 1
+          </button>
+
+          <button class="tab"
+            data-filter="🏹┆ᗞIᐯ 𝑻𝒉𝒆 𝑭𝒐𝒓𝒄𝒆 2">
+            THE FORCE 2
+          </button>
+
+          <button class="tab"
+            data-filter="⚡┆ᗞIᐯ 𝑻𝒉𝒆 𝑭𝒐𝒓𝒄𝒆 3">
+            THE FORCE 3
+          </button>
+
+          <button class="tab" data-filter="Outsider">
+            OUTSIDER
+          </button>
+
+        </div>
+
+        <label class="search-box">
+          <span>⌕</span>
+          <input
+            id="playerSearch"
+            type="search"
+            placeholder="Buscar jogador..."
+            autocomplete="off">
+        </label>
+
+      </div>
+
+      <!-- TABELA -->
+      <div class="table-wrap">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>JOGADOR</th>
+              <th>DIVISÃO</th>
+              <th>BOUNTY</th>
+              <th>STATUS</th>
+            </tr>
+          </thead>
+
+          <tbody id="rankingBody">
+          </tbody>
+
+        </table>
+
+        <div class="empty-state" id="emptyState" hidden>
+          Nenhum jogador encontrado.
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- DIVISÕES -->
+    <section class="section divisions-section" id="divisoes">
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">ENCONTRE SEU LUGAR</div>
+          <h2>AS <span class="red">DIVISÕES</span></h2>
+        </div>
+
+        <div class="section-caption">
+          CADA DIVISÃO TEM SUA<br>
+          PRÓPRIA IDENTIDADE.
+        </div>
+
+      </div>
+
+      <div class="division-grid">
+
+        <article class="division-card">
+
+          <span class="division-number">01</span>
+
+          <div class="division-icon">🐦‍🔥</div>
+
+          <h3>THE FORCE 1</h3>
+
+          <p>
+            O começo de uma trajetória.
+            Mostre seu potencial e construa sua evolução.
+          </p>
+
+          <span class="card-line"></span>
+
+        </article>
+
+        <article class="division-card featured">
+
+          <span class="division-number">02</span>
+
+          <div class="division-icon">🏹</div>
+
+          <h3>THE FORCE 2</h3>
+
+          <p>
+            Consistência, dedicação e desempenho.
+            O próximo passo está aqui.
+          </p>
+
+          <span class="card-line"></span>
+
+        </article>
+
+        <article class="division-card">
+
+          <span class="division-number">03</span>
+
+          <div class="division-icon">⚡</div>
+
+          <h3>THE FORCE 3</h3>
+
+          <p>
+            O topo exige excelência.
+            Entre para competir entre os melhores.
+          </p>
+
+          <span class="card-line"></span>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- ENTRAR NA COMUNIDADE -->
+    <section class="join-banner">
+
+      <div class="join-mark">F</div>
+
+      <div>
+
+        <div class="eyebrow">
+          SUA JORNADA COMEÇA AGORA
+        </div>
+
+        <h2>
+          FAÇA PARTE DA <span class="red">FORÇA.</span>
+        </h2>
+
+        <p>
+          Entre no servidor e venha conhecer a comunidade.
+        </p>
+
+      </div>
+
+      <a class="primary-button"
+         href="https://discord.gg/UupFRQhySK"
+         target="_blank"
+         rel="noopener noreferrer">
+        ENTRAR NO DISCORD ↗
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer>
+
+    <a class="brand" href="#inicio">
+      <span class="brand-mark">F</span>
+      <span>THE<span class="red">FORCE</span></span>
+    </a>
+
+    <span>
+      © 2026 THE FORCE. TODOS OS DIREITOS RESERVADOS.
+    </span>
+
+    <a href="https://discord.gg/UupFRQhySK"
+       target="_blank"
+       rel="noopener noreferrer">
+      DISCORD ↗
+    </a>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
